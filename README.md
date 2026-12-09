@@ -2,7 +2,7 @@
 
 An unofficial Android app for pawchive.
 
-**[Grab the latest APK here](../../releases/latest)**: it's under Assets.
+**[Grab the latest APK here](../../releases/latest)**
 
 ### Installing
 Open the APK on your phone. Android will ask you to allow installs from your browser or file manager the first time; just turn it on and hit Install.
