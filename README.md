@@ -1,24 +1,25 @@
 # Pawdroid
 
-An unofficial Android app for pawchive.
+An unofficial Android app for Pawchive. Browse, follow, watch and save in one place.
 
-**[Grab the latest APK here](../../releases/latest)**
+**[Download the latest version](../../releases/latest)**
 
-### Installing
-Open the APK on your phone. Android will ask you to allow installs from your browser or file manager the first time; just turn it on and hit Install.
+## Features
 
-Play Protect might say it's from an unknown developer. Tap More details → Install anyway.
+- Browse and search creators and posts, with sorting and filters
+- Follow creators and tags, with a Feed and optional notifications for new posts
+- Video player with a mini player, picture in picture, queue and playlists
+- Watch later that groups episodes of the same show
+- Collection: a gallery of liked pictures and videos, and saved posts that open like folders
+- Downloads for pictures and videos
+- NSFW filter: show, blur or hide
+- Data Saver, and SD or HD pictures
+- Local backups of your library and settings
+- 
+## Problems and ideas
 
-### Updates
-The app checks here once a day (or tap Check now in settings).
+Open an issue with your phone model, Android version and what you did.
 
-### Privacy
-Nothing is collected. No accounts, no tracking. Everything stays on your phone, and backups go to your Download folder.
+## Disclaimer
 
-### Bugs
-Something broken? [Open an issue](../../issues/new/choose)
-
-### Support
-If you want to say thanks, [Ko-fi](https://ko-fi.com/pawdruid) ☕
-
-*Fan-made, not affiliated with pawchive. Needs Android 7.0+.*
+For adults only (18+). Pawdroid is not affiliated with Pawchive or any of the services it lists. It hosts no content.
