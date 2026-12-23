@@ -15,7 +15,7 @@ An unofficial Android app for Pawchive. Browse, follow, watch and save in one pl
 - NSFW filter: show, blur or hide
 - Data Saver, and SD or HD pictures
 - Local backups of your library and settings
-- 
+  
 ## Problems and ideas
 
 Open an issue with your phone model, Android version and what you did.
